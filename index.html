@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenangan Kita ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loading-screen">
+        <div class="heart-pulse">❤️</div>
+        <h2 class="loading-text">Sebuah kenangan untuk Dia ❤️</h2>
+    </div>
+
+    <audio id="bg-music" src="lagu.mp3" loop></audio>
+    <button id="music-btn" class="music-control-btn">🎵 Play</button>
+
+    <div id="main-content" class="hidden">
+
+        <section id="interactive-section" class="full-screen">
+            <div class="container-center">
+                <h2 class="section-title">Mau melihat kenangan kita? 🥺</h2>
+                <div class="btn-group">
+                    <button id="enter-btn" class="btn-romantis">Mau banget! ❤️</button>
+                    <button id="flee-btn" class="btn-lucu">Nggak Mau 😜</button>
+                </div>
+            </div>
+        </section>
+
+        <div id="story-content" class="hidden">
+
+            <section class="romantic-message">
+                <h1 class="couple-name">Tellyy & Pinnoo</h1>
+                <div class="typing-container">
+                    <p id="typing-text"></p>
+                </div>
+            </section>
+
+            <section class="gallery-section">
+                <h2 class="section-title">Kenangan yang Menyatu</h2>
+                <div class="heart-mosaic-container" id="heart-mosaic">
+                    </div>
+            </section>
+
+            <section class="timeline-section">
+                <h2 class="section-title">Perjalanan Kita</h2>
+                <div class="timeline">
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-date">28 Februari 2025</div>
+                        <div class="timeline-content">
+                            <img src="images/foto1.jpeg" alt="Momen 1" onerror="this.src='https://picsum.photos/400/300'">
+                            <h3>Pertama Kali ngedate</h3>
+                            <p>Hari di mana semesta mempertemukan kita Dan Membahagiakan Kitaaaa, dan semuanya terasa jauh lebih indaaah.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-date">16 Maret 2025</div>
+                        <div class="timeline-content">
+                            <img src="images/foto2.jpeg" alt="Momen 2" onerror="this.src='https://picsum.photos/400/300'">
+                            <h3>Tawa Bersama</h3>
+                            <p>Salah satu dari jutaan momen berharga saat kita menghabiskan waktu tanpa beban dan hari dimana aku di rayakan oleh mu yang sangat melekat dalam hidup ku.untuk kamu Tellyy kesangannya aku semoga kamu selalu bahagia dan sehat selalu.dari pinno</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <p>Dibuat dengan ❤️ vinno yang pernah jadi kesayanganya shellyyy</p>
+            </footer>
+
+        </div>
+    </div>
+
+    <canvas id="heart-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
